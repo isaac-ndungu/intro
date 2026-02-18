@@ -1,0 +1,20 @@
+- Variables 
+- Data Type 
+    - Strings
+    - Numbers
+    - Booleans 
+    - undefined 
+    - null
+    - objects
+    - arrays
+
+- Conditional Statements
+- Loops 
+- Functions 
+- DOM
+- Asynchronous programming
+- APIs
+- OOP (distinct properties and behaviour) 
+- Testing with Jest
+- jQuery 
+- Ajax
